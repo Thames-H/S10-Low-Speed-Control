@@ -1,0 +1,37 @@
+{
+  "checksums": {
+    "experiments/stage392/s392a-approach/summary.json": "a510f89aab204358365cd1b31f40054a450ea6fb1ddc1aa03441161e8fa88c20",
+    "experiments/stage392/s392a-terrain/summary.json": "7d50865f769627f2185e403fe5b41a0c79513410bc5e531fd5ae73efaf474c5d",
+    "models/s392a.onnx": "9cdea394e1929a3d7784e43c022f7c97bef2fa3b22e2c933a093adebb0deb423",
+    "sources/policy.onnx": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d"
+  },
+  "counts": {
+    "approach": {
+      "both": 357,
+      "candidate": 432,
+      "falls": 0,
+      "gains": 75,
+      "lost": 0,
+      "official": 357,
+      "other_comparisons": 0,
+      "trials": 432
+    },
+    "terrain": {
+      "both": 231,
+      "candidate": 233,
+      "falls": 0,
+      "gains": 2,
+      "lost": 0,
+      "official": 231,
+      "other_comparisons": 2,
+      "trials": 252
+    }
+  },
+  "draws": 2048,
+  "identical_reference": null,
+  "output": "d544d8e32947ef11ef518740cb500bf1bc3c763e4bed333c8670f0d64504dbf0",
+  "rows": 336,
+  "script": "1e62c13cf650686eee8c33868f472dfd8262b5db868dc37e9b753c5ebce3d45d",
+  "seed": 369271,
+  "tag": "s392a"
+}

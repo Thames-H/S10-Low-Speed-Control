@@ -1,0 +1,4 @@
+-r requirements.txt
+# Select a PyTorch build suited to your host. The training run used +cu128.
+torch==2.7.0
+scipy==1.15.3

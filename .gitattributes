@@ -1,0 +1,6 @@
+* -text
+*.onnx binary
+*.pt binary
+*.stl binary
+*.STL binary
+*.png binary
