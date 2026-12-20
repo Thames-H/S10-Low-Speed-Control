@@ -1,0 +1,737 @@
+[
+ {},
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0,
+   "rim_relief_approach": 0,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.74,
+   "resume_driving_phase": 0.3333333333333333
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.74,
+   "resume_driving_phase": 0.3333333333333333
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.88,
+   "resume_driving_phase": 0.375
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.88,
+   "resume_driving_phase": 0.375
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.93,
+   "resume_driving_phase": -0.25
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.93,
+   "resume_driving_phase": -0.25
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.5
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.5
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.93,
+   "resume_driving_phase": -0.5
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.93,
+   "resume_driving_phase": -0.5
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.9,
+   "resume_driving_phase": 0.3125
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.9,
+   "resume_driving_phase": 0.3125
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.94,
+   "resume_driving_phase": 0.5
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.47,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ },
+ {
+  "y": {
+   "flex_hr": 0.27000001072883606,
+   "flex_early": 0.1899999976158142,
+   "flex_across": 0.2800000011920929,
+   "contact860_gain": 2.490000009536743,
+   "contact860_level": 0.28200000524520874,
+   "contact860_risk": 0.6000000238418579,
+   "contact860_heading": 0.8600000143051147,
+   "contact860_steady": 0.7099999785423279,
+   "contact860_delay": 0.41999998688697815,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.9,
+   "resume_still_phase": 0.375,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.94,
+   "resume_driving_phase": 0.5
+  },
+  "slow": {
+   "contact860_gain": 2.2699999809265137,
+   "contact860_level": 0.25200000405311584,
+   "contact860_fade": 0.18400000035762787,
+   "contact860_urgent": 0.7900000214576721,
+   "contact860_delay": 0.4300000071525574,
+   "resume_still_enable": 1,
+   "resume_still_time": 0.84,
+   "resume_still_phase": -0.125,
+   "resume_driving_enable": 1,
+   "resume_driving_time": 0.84,
+   "resume_driving_phase": -0.125
+  },
+  "x": {
+   "relief_gain": 0.9,
+   "relief_limit": 0.012,
+   "relief_shared": 1,
+   "rim_relief_beta": 0.84,
+   "rim_relief_approach": 0.78,
+   "rim_relief_target": 0.642
+  }
+ }
+]

@@ -1,0 +1,209 @@
+{
+  "repository": "DeepRoboticsLab/sdk_deploy",
+  "revision": "aebe93a7db39ecfec01af40ba269b8456b733d94",
+  "files": [
+    {
+      "path": "src/S10_sdk_deploy/policy/policy.onnx",
+      "file": "policy.onnx",
+      "size": 795130,
+      "blob": "f6f7cf29b8ffb26a238aa7759055d9976a579669",
+      "sha256": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d"
+    },
+    {
+      "path": "src/S10_sdk_deploy/run_policy/s10_policy_runner.hpp",
+      "file": "s10_policy_runner.hpp",
+      "size": 9455,
+      "blob": "b32fe3d2ace37bf5372e0e1810cb8d53c876da3b",
+      "sha256": "ccf4436a2dc8a6d70a1ad54fc083fc735976addd0088c11d24a034cf253d37e1"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/mjcf/S10.xml",
+      "file": "mjcf/S10.xml",
+      "size": 15557,
+      "blob": "b68720302e962970cf3696d70ebeac4f98918828",
+      "sha256": "7855e80eb93e55f6bff63dbce195210ee0febf80de6cdfa40baaff6f55f43804"
+    },
+    {
+      "path": "src/S10_sdk_deploy/interface/robot/simulation/mujoco_simulation_ros2.py",
+      "file": "mujoco_simulation_ros2.py",
+      "size": 17564,
+      "blob": "05d753f2e3857be3ab982f8739f5ac89e93c3f1e",
+      "sha256": "ed2f5a82864677d86bfee8cf534107be3e275b558c2f1e8212cfc41d149991b2"
+    },
+    {
+      "path": "src/S10_sdk_deploy/README.md",
+      "file": "S10_README.md",
+      "size": 3921,
+      "blob": "318fa6d06fed8eaefd0e28d115924be434416e25",
+      "sha256": "3a3a236abb9a313b862218713b127c49e127ef882c95ca633eab7dea074fed99"
+    },
+    {
+      "path": "src/S10_sdk_deploy/interface/user_command/dds_command_interface.hpp",
+      "file": "dds_command_interface.hpp",
+      "size": 6323,
+      "blob": "589e88602b4c43ae2d2b3394eb65f700eaf298d2",
+      "sha256": "5f1cae5ff1e6a5f84fa71959686dc006a8b3b8864a1f107ad9f40619e2f86c10"
+    },
+    {
+      "path": "src/S10_sdk_deploy/interface/robot/hardware/s10_interface.hpp",
+      "file": "s10_interface.hpp",
+      "size": 4705,
+      "blob": "6a0e47fc25b405da526ee1e9b524d833d7c36690",
+      "sha256": "777067e7cd338768442ff42715eb7cec21fc07576ff3ee8d5e04be068280a1f9"
+    },
+    {
+      "path": "src/S10_sdk_deploy/state_machine/quadruped_wheel/rl_control_state.hpp",
+      "file": "rl_control_state.hpp",
+      "size": 5227,
+      "blob": "313e7acaf3a337702b0ef8a3df985679be896a52",
+      "sha256": "4c39f35d490ed38cf44a9b19892e9455844553f0533072fbb37024748c2b0588"
+    },
+    {
+      "path": "src/S10_sdk_deploy/state_machine/quadruped_wheel/standup_state.hpp",
+      "file": "standup_state.hpp",
+      "size": 6858,
+      "blob": "497ec3b54c78b7364ea5b388fd5c03502e609dff",
+      "sha256": "db532e6447a1711c7ba646cadd1e3a4010ffbe830963f41f588aad7b0c75561b"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/mjcf/S10_track.xml",
+      "file": "mjcf/S10_track.xml",
+      "size": 145,
+      "blob": "bb427ef3773e364a2ec8629a682448d3526d60b5",
+      "sha256": "f1d373ab39ec38344aa6ada5c2ca18594c348448e6c4bb382409bebce15eee6d"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/mjcf/track_overlay.xml",
+      "file": "mjcf/track_overlay.xml",
+      "size": 17983,
+      "blob": "5e9eee41dc184d7ee7b1ec45666548e1dd35335f",
+      "sha256": "a76c372d3ac76fb15709118832e233568f877f66bb9443ede61454844443949b"
+    },
+    {
+      "path": "LICENSE",
+      "file": "LICENSE.sdk_deploy",
+      "size": 1502,
+      "blob": "6c1a48bed36ae199b973aaf156746e0ce3d9594f",
+      "sha256": "a5faaa5866c9b0414a6f5fe02724e2178b4f0b07426c77b7f3beb3e05f112c94"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/base_link.STL",
+      "file": "meshes/base_link.STL",
+      "size": 4830534,
+      "blob": "628b8c151ddf7cffd40e9a8574f09a9d255289d7",
+      "sha256": "394585c0badd48741c72fc57874d0485e123c7ecc76cf9cebe8a0685c0eaf9af"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fl_hipx.STL",
+      "file": "meshes/fl_hipx.STL",
+      "size": 850884,
+      "blob": "a7a8ddeedf66aceb31a4bac5aa0617cb58b4fc65",
+      "sha256": "72d06cc250037d44013640698a7a54874e4884dd2f5c057323ce55a85fdb78a4"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fl_hipy.STL",
+      "file": "meshes/fl_hipy.STL",
+      "size": 826884,
+      "blob": "72419b1488a9ddd148c130e0ecba90ea240a4d17",
+      "sha256": "03f98411f2d7ce43b270912f44466421bbeaf30173663c15bdd219b674a4855c"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fl_knee.STL",
+      "file": "meshes/fl_knee.STL",
+      "size": 770534,
+      "blob": "82da98254e7cc2354653feb2acf80062978798c2",
+      "sha256": "47d0405e3eb4791d7caf342f03bc957cc1051ee7d249631f81c9ecb09bf7a0db"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fl_wheel.STL",
+      "file": "meshes/fl_wheel.STL",
+      "size": 731384,
+      "blob": "3165dc48b1d8111253d51c4a2fceefffdd424ba9",
+      "sha256": "ebef6a0bd850f0b7883d46f24233c7e0dacd403caf5f1b8dc18d742d0bfaf2f9"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fr_hipx.STL",
+      "file": "meshes/fr_hipx.STL",
+      "size": 863184,
+      "blob": "7cd120fc7175a5341e4d81b16b816ea3dce10e10",
+      "sha256": "ad314bb25f6d33e15b963b5c7dc6a84052dba48e865f634d09dc061051338f73"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fr_hipy.STL",
+      "file": "meshes/fr_hipy.STL",
+      "size": 826534,
+      "blob": "9339786939f86870f85e82897068fc8608f86e93",
+      "sha256": "aa844e64649fe0e0d84303f804dfa6a81c755e27c243379b36e2cf78d887815c"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fr_knee.STL",
+      "file": "meshes/fr_knee.STL",
+      "size": 770134,
+      "blob": "df60da3ec756a0e5b29dcfc4603802d3b3f32cb4",
+      "sha256": "eeb40a8b020990d696d2a3a382e7895cffd23bc862ae23c3ef558f4f00444bc1"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/fr_wheel.STL",
+      "file": "meshes/fr_wheel.STL",
+      "size": 731684,
+      "blob": "b1613372779f2ed03c25435f1a4d015e8e675939",
+      "sha256": "3ba672f805fb63cfbda409959325d5a17e16985622d5c4dc97cafb64bf3a2784"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hl_hipx.STL",
+      "file": "meshes/hl_hipx.STL",
+      "size": 863184,
+      "blob": "0db923b38a79d1ee5592fa86eba854b84b22e75d",
+      "sha256": "e4e0b5e2dbaaab069a9b3b12e18ad56aa2f03ecb1c9167d9360d16e86fa1f52f"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hl_hipy.STL",
+      "file": "meshes/hl_hipy.STL",
+      "size": 826534,
+      "blob": "f2acb11e88c00d3eb89c2c7dae1c288a31e852b7",
+      "sha256": "d6649a94ca73d931ede00ecf3f741f1f7685e794e811152af1ab5744053b0ae5"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hl_knee.STL",
+      "file": "meshes/hl_knee.STL",
+      "size": 769834,
+      "blob": "5778c23609f51d7ee2cbb32686649327a18ae95f",
+      "sha256": "0d393cc959dac947c9e7147aa9150f49a614991f7ba66b7aca679662f29b74fd"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hl_wheel.STL",
+      "file": "meshes/hl_wheel.STL",
+      "size": 731284,
+      "blob": "6d346aa0c3de2d5dab2cb410203bd237b4c6e6d7",
+      "sha256": "e57e1e80dd230a2da4f49e439e59c06adf9f23f37e20130e7ec5eb150ba27adc"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hr_hipx.STL",
+      "file": "meshes/hr_hipx.STL",
+      "size": 851484,
+      "blob": "c6ce71c2889e18817df6fbde54d84b1a81d642d3",
+      "sha256": "0258c98230264d511011dc97e625b625493797f05f6ae4b8e48f7f5aa0d78a12"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hr_hipy.STL",
+      "file": "meshes/hr_hipy.STL",
+      "size": 826534,
+      "blob": "8aa1257eaba326ba9d5df74f05c431c180cccf5f",
+      "sha256": "312c0795118f105279e509baa36e4025d34e263ea2cfd22100e0f5141e63eb50"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hr_knee.STL",
+      "file": "meshes/hr_knee.STL",
+      "size": 770134,
+      "blob": "f4a141b330d6084a4429ff1f2eba98736582804f",
+      "sha256": "a27c78d383457f6cda39eca3b19949a89504bc85a42a1bc750faa150ba03f634"
+    },
+    {
+      "path": "src/S10_sdk_deploy/S10_description/s10_mjcf/meshes/hr_wheel.STL",
+      "file": "meshes/hr_wheel.STL",
+      "size": 731584,
+      "blob": "1d97663e08ed517a4986fee53110a20be041147f",
+      "sha256": "9e74e87e07e1c4717f8185d5669fbaacba0a0079c299d45a9a5d5494e0b3b212"
+    }
+  ]
+}

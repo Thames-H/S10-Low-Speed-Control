@@ -1,0 +1,7 @@
+suite,count,official,sd60af,se56pf,upright,lost_to_stock,gain_vs_stock,lost_to_sd60af,gain_vs_sd60af
+terrain,252,231,233,233,252,0,2,0,0
+approach,432,357,432,432,432,0,75,0,0
+side,320,220,320,320,320,0,100,0,0
+near,448,321,448,448,448,0,127,0,0
+broad,612,475,611,611,612,0,136,0,0
+all,2064,1604,2044,2044,2064,0,440,0,0

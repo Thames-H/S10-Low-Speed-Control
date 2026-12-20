@@ -1,0 +1,46 @@
+{
+  "repository": "DeepRoboticsLab/sdk_deploy",
+  "revision": "aebe93a7db39ecfec01af40ba269b8456b733d94",
+  "files": [
+    {
+      "path": "src/S10_sdk_deploy/run_policy/policy_runner_base.hpp",
+      "blob": "e8c9da342b5dfdcb979f7b54dc0c2b11c4baf23a",
+      "sha256": "e07fa87129d2aa86dc2c66fcc0216ed6570c398b93893c100b54c2a5f6ac458f"
+    },
+    {
+      "path": "src/S10_sdk_deploy/include/types/common_types.h",
+      "blob": "4334e7a928bf09086fcbc47633ac23474bfd5567",
+      "sha256": "9c68937ffa92d124028aaf1619eaa73d94610eee4dea89371452cce878da11ec"
+    },
+    {
+      "path": "src/S10_sdk_deploy/include/types/custom_types.h",
+      "blob": "8450bc39d6b96ff90a900db85331fb811ee51c60",
+      "sha256": "87eecc41cf4ee432e23af7ef9d735fc6df47934483e084e1364c6f69804828cb"
+    },
+    {
+      "path": "src/S10_sdk_deploy/include/utils/basic_function.hpp",
+      "blob": "0bf99ab318369cec87666cbc3f8968adb341e09f",
+      "sha256": "63e65e7326f1f9537da06ca13dbc97a179e10b1ce247c7cee0d3a957480f9ed4"
+    },
+    {
+      "path": "src/S10_sdk_deploy/state_machine/parameters/control_parameters.h",
+      "blob": "80c1e477d5642fa860e3bfa7cfc60620744ced7b",
+      "sha256": "7b63416df02c4abf83a4bf58aea1a55beef6b4bc3e39dd55835959a98cd898b8"
+    },
+    {
+      "path": "src/S10_sdk_deploy/state_machine/parameters/s10_control_parameters.cpp",
+      "blob": "d2c99aae86a1ab6803abc15ec4e2fa5544a36258",
+      "sha256": "0e4e95e4e9fb13e98c39886d5ca0764ab9bb6a9aeab52b43ff8091811b7cbdc6"
+    },
+    {
+      "path": "src/S10_sdk_deploy/interface/robot/robot_interface.h",
+      "blob": "7f2fc5e7b7c525aedb20b0a9ba876fa6783968fc",
+      "sha256": "1e2bf990f50d459964b81264ca6a11bb5635a8c62f74b1f1e3f4b9a3276a5b64"
+    },
+    {
+      "path": "src/S10_sdk_deploy/interface/robot/hardware/dds_interface.hpp",
+      "blob": "fdee0c7bc8705740ec362fc8f89318460b2319cb",
+      "sha256": "6608846c35e85c1d27acfef3df56cfea46a46e5ad655236837019ba112049a01"
+    }
+  ]
+}

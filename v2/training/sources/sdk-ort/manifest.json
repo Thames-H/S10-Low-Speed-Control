@@ -1,0 +1,54 @@
+{
+  "repository": "DeepRoboticsLab/sdk_deploy",
+  "revision": "aebe93a7db39ecfec01af40ba269b8456b733d94",
+  "files": [
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/LICENSE",
+      "blob": "48bc6bb4996ac924359e8e28b9ae88970e5ed3fc",
+      "size": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+    },
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/ThirdPartyNotices.txt",
+      "blob": "7b2bbdd2094d14e40338c7645b25a78ae8cd5364",
+      "size": 326866,
+      "sha256": "e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc"
+    },
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/VERSION_NUMBER",
+      "blob": "57807d6d0d0c0a1a50ff3aacaff26d941b47b125",
+      "size": 7,
+      "sha256": "a482aec6f30758f5ba391b686d1f33d8ef1ab78ac649da44307ae41eb5ecad43"
+    },
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/include/onnxruntime_c_api.h",
+      "blob": "b01b7e48dc87bbeeb026c61fb06c591053853ad1",
+      "size": 275409,
+      "sha256": "d683537d0fdc29e977b5520f7f15d87a0ac212ae6d94fa9be8893a52655621ae"
+    },
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/include/onnxruntime_cxx_api.h",
+      "blob": "bc6f381bb82a0e4690f0d42a1f611677e87d574e",
+      "size": 128360,
+      "sha256": "28b21dfc371fb53d1ba67356adeb124f36643ee5ab6f1ad2e9afbf09eb4bf305"
+    },
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/include/onnxruntime_cxx_inline.h",
+      "blob": "94ad2118fa4d617b29d943665722590b666dc0fb",
+      "size": 104233,
+      "sha256": "c41b9a11aac46851f68f4bd888bb2444a0e1eb6b37eadb41bf15f5154b48ea31"
+    },
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/include/onnxruntime_float16.h",
+      "blob": "408d3ccfb2416ccac13c0a66c041bbb7b4b0417c",
+      "size": 17860,
+      "sha256": "6c4db3d1954b266c4febe413351af86cac922e3448538e7e452e51d646e56a4a"
+    },
+    {
+      "path": "src/S10_sdk_deploy/third_party/onnxruntime/x86/lib/libonnxruntime.so.1.22.0",
+      "blob": "58b08f593c0c6a5a3fa523728069f876bf955c51",
+      "size": 21042416,
+      "sha256": "3da6146e14e7b8aaec625dde11d6114c7457c87a5f93d744897da8781e35c673"
+    }
+  ]
+}

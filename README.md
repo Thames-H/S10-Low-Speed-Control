@@ -1,4 +1,12 @@
-# 山猫 S10 低速运动控制 · s392a
+# 山猫 S10 低速运动控制
+
+**[第二版仿真候选 se56pf](v2/README.md)** · [三轴总表](v2/evidence/comparison/README.md) · [训练和权重](v2/training/README.md) · [编译版 v2 时序说明](v2/TIMING.md)
+
+第二版申请真机复测。MuJoCo 独立单轴测试 960/960 组净方向正确，连续 1 秒窗口均正向。PhysX 偏航仍有短时反向，右后髋外展关节扭矩均方根最高比原厂高 1.327 N·m。尚无本版实机验收结果。
+
+下面的说明和根目录复现命令对应[第一版 s392a](https://github.com/Thames-H/S10-Low-Speed-Control/tree/fd2e8f1e2a68dba1cd8618e755cbda3b635df6ad)。第二版复现请从 `v2/` 开始。
+
+## 第一版 s392a
 
 本仓库用于[云深处开源悬赏 1](https://developer.deeprobotics.cn/community/t/1-20-000-s10/336)的仿真复核。模型在 MuJoCo 中能分别响应三条低速指令。横移 10 秒净移动 49.09 cm，最大偏航偏差 3.04°。尚无真机测试、人工步态评分或关节温度记录。
 
